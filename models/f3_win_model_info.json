@@ -1,0 +1,41 @@
+{
+ "model": "Logistic Regression (C=0.1)",
+ "features": [
+  "runs_needed_start",
+  "balls_left",
+  "wkts_in_hand_start",
+  "rrr",
+  "crr",
+  "over",
+  "year",
+  "target",
+  "log_balls_left",
+  "rrr_sq",
+  "wkts_x_balls",
+  "need_per_wkt",
+  "bl_overs",
+  "bl_share",
+  "bl_econ",
+  "bl_gap",
+  "bl_best2",
+  "is_psl",
+  "target_vs_par"
+ ],
+ "groups": [
+  "core",
+  "venue",
+  "bowling_left"
+ ],
+ "trained_before": "2026-03-26",
+ "n_train_rows": 12624,
+ "frontline_overs": 20,
+ "league_death_econ": 9.557624203177173,
+ "valid_log_loss": 0.4477359798561886,
+ "valid_brier": 0.14748991381925183,
+ "valid_accuracy": 0.7914768277067301,
+ "baseline_log_loss": 0.6933644759168484,
+ "psl_weight": 1.0,
+ "variant": "+ is_psl | C: B + target vs par",
+ "calibration_gap": 0.035366578758248404,
+ "par_window_matches": 40
+}
